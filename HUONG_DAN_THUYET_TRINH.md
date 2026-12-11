@@ -1,6 +1,8 @@
 # Tập trình bày để hiểu, không học thuộc bài
 
-Slide chính bằng tiếng Anh. Speaker notes trong PowerPoint bằng tiếng Việt. Có 14 slide chính để trình bày khoảng 12–15 phút; phần backup chỉ mở khi cần trả lời. Nếu thời gian ngắn, gộp hai slide Task 3 và bỏ demo trực tiếp, dùng ảnh inference đã lưu.
+Slide bằng tiếng Anh, speaker notes trong PowerPoint bằng tiếng Việt. Bản hoàn thiện có **12 slide, tính cả bìa và kết luận**, phù hợp khoảng 12–15 phút. Không có slide hỏi–đáp hay phần backup. Khi tập nói, mở Notes trong PowerPoint; khi trình chiếu, dùng Presenter View để xem ghi chú trên màn hình riêng.
+
+Mạch trình bày: (1) giới thiệu; (2) bài toán, nhãn và dữ liệu; (3) ba phương pháp; (4) training và số tham số; (5) thiết kế thực nghiệm và Recall; (6) xử lý ảnh; (7) kết quả chính; (8) ví dụ đúng/sai; (9) calibration; (10) filtering và đặc trưng; (11) optical flow; (12) kết luận và giới hạn. Các câu tự kiểm tra bên dưới chỉ dùng lúc học, không nằm trong slide trình bày.
 
 ## Câu chuyện trong 40 giây
 
@@ -19,7 +21,7 @@ Mỗi lượt chỉ học một phần khoảng 10–15 phút. Cuối lượt gh
 
 Phạm vi giữ A/B/C và một training loop chung. Học nhãn, vector, metric và cập nhật trọng số trước. Bootstrap là phần bổ sung: mặc định `RUN_BOOTSTRAP=False`, phần xem lỗi và inference vẫn chạy. `METHODS_AND_SCOPE_VI.md` giải thích lý do chọn phương pháp và dẫn tới paper gốc.
 
-## Các câu thầy có thể hỏi
+## Tự kiểm tra hiểu bài
 
 **1. Input và output chính xác là gì?** Ảnh RGB; crop mode dùng thêm box cho sẵn. Output là danh sách ảnh gallery xếp theo cosine, không phải tên loại áo. Notebook mục 1, 2, 9.
 
