@@ -1,6 +1,6 @@
 {
   "code_cells": 14,
-  "code_sha256": "c1b82ca82eec908cba1950ef8a2344886eee50886b898d0ef3bce6f51fe823b7",
+  "code_sha256": "5fd24b020969a3357933c2d586c6841c1541863541468ed363abc940f96c5d7e",
   "english_executed_without_errors": true,
   "both_languages_identical_code": true,
   "historical_metric_sets_recomputed": 10,
@@ -46,5 +46,56 @@
     "bytes": 16385153,
     "sha256": "96ce01101c9b7671aa274392dc70f2b95439016e09a4be77f5cce55b0aea4fac",
     "verified_artifacts": 40
+  },
+  "recorded_full_data_seed0_provenance": {
+    "code_sha256": "c1b82ca82eec908cba1950ef8a2344886eee50886b898d0ef3bce6f51fe823b7",
+    "note": "Previously recorded full-data seed-0 checks. This revision validated review mode and small training integration; it did not rerun the benchmark."
+  },
+  "parameter_counts": {
+    "check": "Shape/parameter audit only; no weights loaded, GPU allocation, forward pass or training.",
+    "notebook_sha256": "ab7da3a45c05074a87e516709ab329b6db76ea76b4ebdf569c00d3c2cc0c2ba4",
+    "config_sha256": "b575ef3c36f2a057fa19e221650105052d61cc9c1a972ec15019c6261ec98770",
+    "full_clip_parameters_including_text": 151277313,
+    "image_encoder_with_projection_parameters": 87849216,
+    "training_product_identities": 3598,
+    "methods": {
+      "zeroshot": {
+        "inference_structure_parameters": 87849216,
+        "original_clip_trainable_parameters": 0,
+        "retained_adaptation_parameters": 0,
+        "retained_adaptation_percent_of_image_encoder": 0.0,
+        "training_only_arcface_parameters": 0,
+        "total_parameters_optimized_during_training": 0,
+        "lora_target_projection_count": 0
+      },
+      "adapter": {
+        "inference_structure_parameters": 87980288,
+        "original_clip_trainable_parameters": 0,
+        "retained_adaptation_parameters": 131072,
+        "retained_adaptation_percent_of_image_encoder": 0.1492011038550418,
+        "training_only_arcface_parameters": 1842176,
+        "total_parameters_optimized_during_training": 1973248,
+        "lora_target_projection_count": 0,
+        "arcface_margin_radians": 0.5,
+        "arcface_scale": 64.0
+      },
+      "lora": {
+        "inference_structure_parameters": 88144128,
+        "original_clip_trainable_parameters": 0,
+        "retained_adaptation_parameters": 294912,
+        "retained_adaptation_percent_of_image_encoder": 0.33570248367384403,
+        "training_only_arcface_parameters": 1842176,
+        "total_parameters_optimized_during_training": 2137088,
+        "lora_target_projection_count": 24,
+        "arcface_margin_radians": 0.5,
+        "arcface_scale": 64.0
+      }
+    }
+  },
+  "current_revision_checks": {
+    "mode": "review",
+    "bootstrap_enabled": false,
+    "parameter_counts_crosschecked": true,
+    "full_benchmark_training_rerun": false
   }
 }

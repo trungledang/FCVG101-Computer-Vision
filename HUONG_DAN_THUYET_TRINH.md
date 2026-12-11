@@ -9,13 +9,15 @@ Slide chính bằng tiếng Anh. Speaker notes trong PowerPoint bằng tiếng V
 ## Cách học với hai notebook
 
 1. Đọc mục 1–2 của notebook Việt. Tự chỉ một ảnh, bbox, item_id và giải thích cái nào vào encoder. Đừng đọc phần model trước khi nói được việc này.
-2. Đọc mục 3–4. Vẽ lại ảnh thành 512 số, rồi so một query với ba ảnh bằng ví dụ cosine. Tự tính Recall bằng tay.
+2. Đọc mục 3–4. Chạy bảng đếm tham số, phân biệt tổng model với phần adaptation và ArcFace được học. Vẽ lại ảnh thành 512 số, rồi so một query với ba ảnh bằng ví dụ cosine. Tự tính Recall bằng tay.
 3. Đọc mục 5–6. Chỉ ra nơi `backward()` cập nhật tham số và nơi validation chọn checkpoint. Giải thích vì sao test không đi qua `optimizer.step()`.
 4. Đọc mục 7–9. Tự đọc bảng kết quả, mở một ảnh sai và chạy lại inference. Nói rõ kết quả cũ, metric tính lại và inference mới khác nhau thế nào.
 5. Đọc mục 10–12. Với mỗi thuật toán OpenCV chỉ cần nói được input, output, ý nghĩa và một trường hợp sai.
 6. Đóng tài liệu. Nói toàn bài trong hai phút, rồi nhờ bạn hỏi năm câu cơ bản ở dưới. Quên thì mở đúng mục, không đọc lại từ đầu.
 
 Mỗi lượt chỉ học một phần khoảng 10–15 phút. Cuối lượt ghi một câu mình hiểu và một câu còn vướng. Hôm sau tự trả lời trước khi mở notebook. Hai bạn nên đổi vai; người phụ trách data vẫn phải giải thích được model, và ngược lại.
+
+Phạm vi giữ A/B/C và một training loop chung. Học nhãn, vector, metric và cập nhật trọng số trước. Bootstrap là phần bổ sung: mặc định `RUN_BOOTSTRAP=False`, phần xem lỗi và inference vẫn chạy. `METHODS_AND_SCOPE_VI.md` giải thích lý do chọn phương pháp và dẫn tới paper gốc.
 
 ## Các câu thầy có thể hỏi
 

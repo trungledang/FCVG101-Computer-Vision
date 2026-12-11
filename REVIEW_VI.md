@@ -8,6 +8,8 @@ Task 1 có baseline full image và hai cách thay thế: crop, augmentation. Tas
 
 ## Những điểm đã sửa
 
+- Theo mức xuất phát của hai người mới học, giữ A/B/C và làm rõ một pipeline chung. Tách các câu lệnh viết gộp thành từng dòng, nối các cấu hình adapter/LoRA và training trực tiếp với `CONFIG`.
+- Đếm tham số ngay trong notebook từ model được dựng, gồm cả ArcFace chỉ dùng lúc train; kiểm tra trọng số CLIP gốc được đóng băng. Bootstrap trở thành tùy chọn, không chặn phân tích lỗi hoặc inference.
 - Viết lại notebook tuyến tính, gồm cả đường train và đường kiểm tra/demo. Chế độ mặc định không cần train hàng giờ khi thuyết trình.
 - Tách rõ kết quả v1 đã có với code mới. V2 chưa chạy không được dùng để giải thích các số v1.
 - Kiểm lại cả 10 bộ Recall từ thứ hạng lưu, thay vì chỉ tin bảng JSON. Nạp lại checkpoint và chạy inference mới trên toàn gallery.
