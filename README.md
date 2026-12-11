@@ -1,0 +1,84 @@
+# FCVG101: in-shop product retrieval
+
+One Intro Computer Vision project, with independent OpenCV exercises for Task 3.
+
+Source: https://github.com/trungledang/FCVG101-Computer-Vision . Recorded adaptations and rankings: [coursework-v1 release](https://github.com/trungledang/FCVG101-Computer-Vision/releases/tag/coursework-v1).
+
+**Public copy:** the notebooks have no embedded outputs. `FCVG101_report_public.pdf` omits DeepFashion image examples. The complete report, slides and executed outputs are kept in the local coursework folder. Get the dataset from its owner to reproduce those examples.
+
+## Files to use
+
+| File | Purpose |
+|---|---|
+| `FCVG101_end_to_end.ipynb` | English notebook: data, preprocessing, models, training, evaluation, inference and Task 3 |
+| `FCVG101_hoc_va_bao_ve_VI.ipynb` | Same code, with detailed Vietnamese explanations and self-check questions |
+| `FCVG101_report.pdf` | English coursework report |
+| `FCVG101_slides.pptx` | Editable English slides, with Vietnamese speaker notes |
+| `HUONG_DAN_THUYET_TRINH.md` | A short rehearsal plan and answers to likely questions |
+| `REVIEW_VI.md` | What was corrected, what was removed, and remaining limitations |
+
+The report and slides use the recorded v1 experiments. They do not present the rewritten implementation as a new full training run. Review mode recomputes metrics from stored rankings, performs a real gradient update demonstration, reloads a checkpoint and reruns inference. The two notebooks contain identical code cells.
+
+## Set up
+
+Python 3.12 is the tested version. Create a virtual environment, select it as the notebook kernel and install the requirements:
+
+```powershell
+python -m venv .venv
+.venv\Scripts\python.exe -m pip install -r requirements.txt
+.venv\Scripts\python.exe -m pip install jupyterlab
+.venv\Scripts\python.exe -m ipykernel install --user --name fcvg101
+```
+
+For CUDA, install the PyTorch build appropriate to the machine using the official selector at https://pytorch.org/get-started/locally/ . CPU inference also works but is slower. The recorded experiment used an RTX 3050 Ti Laptop GPU with 4 GB VRAM. `environment.json` records the environment used to verify this package.
+
+Acquire DeepFashion In-shop from its owner: https://mmlab.ie.cuhk.edu.hk/projects/DeepFashion/InShopRetrieval.html . Arrange it as follows:
+
+```text
+DeepFashion/
+  img/...
+  list_bbox_inshop.txt
+  Eval/list_eval_partition.txt
+```
+
+In the first notebook cell, set `DATA` directly, or set `FCVG_DATA` before starting Jupyter:
+
+```powershell
+$env:FCVG_DATA = 'E:\path\to\DeepFashion'
+```
+
+The local coursework directory is detected automatically. It does not need another copy of the dataset.
+
+## Resources
+
+Run `python tools/download_public_resources.py` from this folder to obtain the pinned CLIP checkpoint, OpenCV samples and recorded adaptations/rankings. This downloads approximately 630 MB and skips files already present. The notebook can also fetch CLIP through Hugging Face automatically if it is not available locally.
+
+The trained adaptations and recorded rankings are in `FCVG101_model_resources.zip`. Extract it **into this folder** so that it creates `results_v1/`. JSON summaries are small enough to include in the source ZIP. The full manifest checks that the model and ranking files match the recorded artifacts.
+
+Public resources:
+
+- CLIP: `openai/clip-vit-base-patch32`, revision `3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268`.
+- OpenCV: chessboard `left*.jpg` images and `vtest.avi`, from the official sample repository.
+- Trained models: [download the recorded resource ZIP](https://github.com/trungledang/FCVG101-Computer-Vision/releases/download/coursework-v1/FCVG101_model_resources.zip). The same URL is saved in `resource_links.json` and the report.
+
+## Run from beginning to end
+
+Start Jupyter in this folder, open the English notebook, choose the installed Python kernel, and select **Restart Kernel and Run All**. The default is `MODE = "review"`. It runs data inspection, preprocessing examples, model definitions, one illustrative gradient step, metric verification, inference and all OpenCV exercises. On the tested GPU the full review takes about two minutes. Timing depends on hardware and cached resources.
+
+To run training instead, change the first cell to `MODE = "train"` or set `FCVG_MODE=train` before starting the kernel. Training runs the small learning-rate searches, the three preprocessing settings, and the three-seed adaptation comparison. It selects checkpoints using validation before the final test stage and saves results in `new_runs/`. This takes hours rather than presentation time. Use an empty `new_runs/` directory for an independent repeat. The supplied report continues to describe v1 until it is explicitly updated from those new results.
+
+The rewritten training loop advances its cosine schedule only after a successful mixed-precision optimiser update. The historical v1 code advanced it even if gradient scaling skipped an update. The new path is therefore a documented reproduction of the experimental recipe with that correction, not a promise of bitwise identical results.
+
+## Read the results correctly
+
+The input is an RGB image and, for crop mode, a supplied box. The output is an image ranking. Labels are product identities, not clothing categories. Test products are excluded from training. ArcFace uses 3,598 training identities; its training-only prototypes are discarded for retrieval.
+
+The recorded crop-input test Recall@1 is 43.68% for frozen CLIP, 56.39% for the adapter and 88.84% for LoRA. B/C values are means over three seeds. The result describes this experiment. It does not isolate adaptation location from capacity, architecture or tuning, and does not establish performance on consumer photographs.
+
+## Submission and version control
+
+`FCVG101_source.zip` contains the notebooks, requirements, summaries, manifest and instructions. It excludes the dataset, weights, rankings, executed image outputs and local environment. The PDF report and source ZIP are each checked against the brief's 5 MB limit. Keep the separately hosted model resources accessible to the marker.
+
+`verification/` contains local execution evidence, render previews and the small training checks. `_build/` contains local artifact-generation tools. Neither is required to understand or run the main notebook.
+
+The supplied `.gitignore` keeps data, weights, caches and local generated artifacts out of Git. The public repository includes source, small result summaries, learning notes and the public report. Replace group details as needed and follow the module's AI-assistance policy.

@@ -1,0 +1,33 @@
+{
+ "name": "zeroshot_crop_s0",
+ "method": "zeroshot",
+ "mode": "crop",
+ "seed": 0,
+ "lr": null,
+ "val": {
+  "R@1": 67.96,
+  "R@10": 91.67,
+  "R@20": 94.11
+ },
+ "history": [],
+ "trainable": 0,
+ "minutes": 0.1,
+ "test": {
+  "R@1": 43.68,
+  "R@10": 73.27,
+  "R@20": 79.8
+ },
+ "cfg": {
+  "backbone": "openai/clip-vit-base-patch32",
+  "img_size": 224,
+  "batch_size": 64,
+  "adapter_hidden": 128,
+  "adapter_alpha": 0.2,
+  "lora_r": 8,
+  "lora_alpha": 16,
+  "lora_dropout": 0.1,
+  "loss_lr": 0.01,
+  "weight_decay": 0.0001,
+  "epochs": 0
+ }
+}

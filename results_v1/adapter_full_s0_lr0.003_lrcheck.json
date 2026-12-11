@@ -1,0 +1,50 @@
+{
+ "name": "adapter_full_s0_lr0.003_lrcheck",
+ "method": "adapter",
+ "mode": "full",
+ "seed": 0,
+ "lr": 0.003,
+ "cfg": {
+  "backbone": "openai/clip-vit-base-patch32",
+  "img_size": 224,
+  "batch_size": 64,
+  "adapter_hidden": 128,
+  "adapter_alpha": 0.2,
+  "lora_r": 8,
+  "lora_alpha": 16,
+  "lora_dropout": 0.1,
+  "loss_lr": 0.01,
+  "weight_decay": 0.0001,
+  "epochs": 3
+ },
+ "val": {
+  "R@1": 74.68,
+  "R@10": 93.86,
+  "R@20": 96.05
+ },
+ "history": [
+  {
+   "epoch": 1,
+   "loss": 38.046,
+   "val_R@1": 72.58,
+   "val_R@10": 92.35,
+   "val_R@20": 95.46
+  },
+  {
+   "epoch": 2,
+   "loss": 33.559,
+   "val_R@1": 74.18,
+   "val_R@10": 93.19,
+   "val_R@20": 96.05
+  },
+  {
+   "epoch": 3,
+   "loss": 31.793,
+   "val_R@1": 74.68,
+   "val_R@10": 93.86,
+   "val_R@20": 96.05
+  }
+ ],
+ "trainable": 131072,
+ "minutes": 7.3
+}

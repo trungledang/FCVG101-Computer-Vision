@@ -1,0 +1,90 @@
+{
+ "name": "lora_crop_s1_lr0.0003",
+ "method": "lora",
+ "mode": "crop",
+ "seed": 1,
+ "lr": 0.0003,
+ "cfg": {
+  "backbone": "openai/clip-vit-base-patch32",
+  "img_size": 224,
+  "batch_size": 64,
+  "adapter_hidden": 128,
+  "adapter_alpha": 0.2,
+  "lora_r": 8,
+  "lora_alpha": 16,
+  "lora_dropout": 0.1,
+  "loss_lr": 0.01,
+  "weight_decay": 0.0001,
+  "epochs": 8
+ },
+ "val": {
+  "R@1": 93.27,
+  "R@10": 98.74,
+  "R@20": 99.07
+ },
+ "history": [
+  {
+   "epoch": 1,
+   "loss": 37.8,
+   "val_R@1": 86.96,
+   "val_R@10": 97.48,
+   "val_R@20": 98.32
+  },
+  {
+   "epoch": 2,
+   "loss": 31.779,
+   "val_R@1": 88.48,
+   "val_R@10": 98.07,
+   "val_R@20": 98.65
+  },
+  {
+   "epoch": 3,
+   "loss": 27.829,
+   "val_R@1": 91.34,
+   "val_R@10": 98.57,
+   "val_R@20": 98.99
+  },
+  {
+   "epoch": 4,
+   "loss": 23.732,
+   "val_R@1": 92.68,
+   "val_R@10": 98.57,
+   "val_R@20": 99.07
+  },
+  {
+   "epoch": 5,
+   "loss": 20.5,
+   "val_R@1": 92.68,
+   "val_R@10": 98.74,
+   "val_R@20": 98.99
+  },
+  {
+   "epoch": 6,
+   "loss": 18.385,
+   "val_R@1": 93.02,
+   "val_R@10": 98.74,
+   "val_R@20": 99.07
+  },
+  {
+   "epoch": 7,
+   "loss": 17.229,
+   "val_R@1": 93.19,
+   "val_R@10": 98.74,
+   "val_R@20": 99.07
+  },
+  {
+   "epoch": 8,
+   "loss": 16.775,
+   "val_R@1": 93.27,
+   "val_R@10": 98.74,
+   "val_R@20": 99.07
+  }
+ ],
+ "trainable": 294912,
+ "minutes": 22.0,
+ "test": {
+  "R@1": 88.79,
+  "R@10": 97.73,
+  "R@20": 98.46
+ }
+}
