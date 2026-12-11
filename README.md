@@ -6,13 +6,15 @@ Source: https://github.com/trungledang/FCVG101-Computer-Vision . Recorded adapta
 
 **Read without running:** both notebooks include saved numeric results, the results chart and OpenCV sample figures from the verified review execution. DeepFashion image panels and the example raw annotation are omitted from the public preview. `FCVG101_report_public.pdf` also omits those image examples. The local internal-study ZIP includes the complete image outputs and an HTML file that opens in a browser. Get the dataset from its owner when you want to rerun the code.
 
+**Presentation:** [view the 14-slide PDF](FCVG101_slides_public.pdf) or [download the editable PowerPoint](https://github.com/trungledang/FCVG101-Computer-Vision/releases/latest/download/FCVG101_slides_public.pptx). Slides are in English, with Vietnamese speaker notes in PowerPoint and clickable links to the original method papers. The public deck replaces DeepFashion photographs with labeled schematics; the complete local deck uses the recorded image examples. Both present the same experimental results.
+
 ## Bắt đầu học (tiếng Việt)
 
 Bạn có thể đọc ngay trên GitHub, chưa cần cài Python. Đi theo thứ tự này:
 
 1. Đọc [phương pháp và phạm vi](METHODS_AND_SCOPE_VI.md): bài toán, input/output, nhãn, A/B/C và phần trọng số được học.
 2. Mở [notebook giải thích tiếng Việt](FCVG101_hoc_va_bao_ve_VI.ipynb). Học mục 1–2 về dữ liệu; 3–5 về vector, model và training; 6–9 về thí nghiệm, đánh giá và inference; 10–12 về OpenCV. Dừng ở các câu tự kiểm tra trước khi đọc tiếp.
-3. Dùng [hướng dẫn thuyết trình](HUONG_DAN_THUYET_TRINH.md) để hai người đổi vai hỏi và trả lời. [Report public](FCVG101_report_public.pdf) là bản tiếng Anh để đối chiếu cách viết kết quả.
+3. Xem [14 slide](FCVG101_slides_public.pdf), rồi dùng [hướng dẫn thuyết trình](HUONG_DAN_THUYET_TRINH.md) để hai người đổi vai hỏi và trả lời. [Report public](FCVG101_report_public.pdf) là bản tiếng Anh để đối chiếu cách viết kết quả.
 
 Notebook public đã có output số, biểu đồ kết quả và ảnh mẫu OpenCV để đọc ngay; phần ảnh DeepFashion có trong gói học nội bộ. Nếu nhận `FCVG101_internal_study.zip` từ thành viên nhóm, giải nén rồi mở `START_HERE.html` bằng trình duyệt: bản này có đầy đủ hình và không cần Python để đọc. Để chạy lại code, làm theo **Set up → Resources → Run from beginning to end** bên dưới và tự lấy dataset từ chủ sở hữu. Bắt đầu bằng chế độ `review`; `train` chạy lại các thí nghiệm và tốn nhiều thời gian hơn.
 
@@ -23,6 +25,8 @@ Notebook public đã có output số, biểu đồ kết quả và ảnh mẫu O
 | [FCVG101_end_to_end.ipynb](FCVG101_end_to_end.ipynb) | English notebook: data, preprocessing, models, training, evaluation, inference and Task 3 | GitHub |
 | [FCVG101_hoc_va_bao_ve_VI.ipynb](FCVG101_hoc_va_bao_ve_VI.ipynb) | Same code, with detailed Vietnamese explanations and self-check questions | GitHub |
 | [FCVG101_report_public.pdf](FCVG101_report_public.pdf) | English report without DeepFashion image examples | GitHub |
+| [FCVG101_slides_public.pptx](FCVG101_slides_public.pptx) | 14 editable English slides, Vietnamese notes; DeepFashion examples shown schematically | GitHub |
+| [FCVG101_slides_public.pdf](FCVG101_slides_public.pdf) | The same public slides for reading without PowerPoint | GitHub |
 | `FCVG101_report.pdf` | Complete English coursework report | Local coursework folder |
 | `FCVG101_slides.pptx` | Editable English slides, with Vietnamese speaker notes | Local coursework folder |
 | [HUONG_DAN_THUYET_TRINH.md](HUONG_DAN_THUYET_TRINH.md) | A short rehearsal plan and answers to likely questions | GitHub |
@@ -103,4 +107,4 @@ For full image examples within the study group, use the local `FCVG101_internal_
 
 Notebook code is identical in English and Vietnamese; the verified English-run outputs are copied into the Vietnamese explanations. `verification_summary.json` records the executed code fingerprint and the checks that passed. The public copy omits loading progress, dependency warnings and the identified DeepFashion image/sample outputs; the saved measurements are unchanged.
 
-The supplied `.gitignore` keeps data, weights, caches and local generated artifacts out of Git. The public repository includes source, small result summaries, learning notes and the public report. Replace group details as needed and follow the module's AI-assistance policy.
+The supplied `.gitignore` keeps data, weights, caches and local generated artifacts out of Git. The public repository includes source, small result summaries, learning notes, the public report and the public slides. Replace group details as needed and follow the module's AI-assistance policy.

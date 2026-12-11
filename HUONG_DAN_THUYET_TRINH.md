@@ -2,6 +2,8 @@
 
 Slide bằng tiếng Anh, speaker notes trong PowerPoint bằng tiếng Việt. Bản hoàn thiện có **14 slide, tính cả bìa và kết luận**, phù hợp khoảng 14–16 phút. Không có slide hỏi–đáp hay phần backup. Khi tập nói, mở Notes trong PowerPoint; khi trình chiếu, dùng Presenter View để xem ghi chú trên màn hình riêng.
 
+Trên GitHub có `FCVG101_slides_public.pptx` và bản PDF để đọc ngay. Các ảnh DeepFashion được thay bằng sơ đồ có ghi rõ là minh họa; kết quả số giữ nguyên. Khi nhóm trình bày với các ảnh thực đã kiểm tra, dùng bản `FCVG101_slides.pptx` trong thư mục bài làm hoặc gói học nội bộ.
+
 Mạch trình bày sau trang bìa:
 
 - Trang 2–3: ảnh đầu vào, nhãn `item_id`, ground truth và cách chia dữ liệu.

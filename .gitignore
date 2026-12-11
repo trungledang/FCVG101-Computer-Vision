@@ -12,6 +12,8 @@ node_modules/
 *.pptx
 *.pdf
 !FCVG101_report_public.pdf
+!FCVG101_slides_public.pptx
+!FCVG101_slides_public.pdf
 results_v1/*.pt
 results_v1/*.npy
 *.pt
