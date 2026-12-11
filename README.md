@@ -4,7 +4,7 @@ One Intro Computer Vision project, with independent OpenCV exercises for Task 3.
 
 Source: https://github.com/trungledang/FCVG101-Computer-Vision . Recorded adaptations and rankings: [coursework-v1 release](https://github.com/trungledang/FCVG101-Computer-Vision/releases/tag/coursework-v1).
 
-**Public copy:** the notebooks have no embedded outputs. `FCVG101_report_public.pdf` omits DeepFashion image examples. The complete report, slides and executed outputs are kept in the local coursework folder. Get the dataset from its owner to reproduce those examples.
+**Read without running:** both notebooks include saved numeric results, the results chart and OpenCV sample figures from the verified review execution. DeepFashion image panels and the example raw annotation are omitted from the public preview. `FCVG101_report_public.pdf` also omits those image examples. The local internal-study ZIP includes the complete image outputs and an HTML file that opens in a browser. Get the dataset from its owner when you want to rerun the code.
 
 ## Bắt đầu học (tiếng Việt)
 
@@ -14,7 +14,7 @@ Bạn có thể đọc ngay trên GitHub, chưa cần cài Python. Đi theo th�
 2. Mở [notebook giải thích tiếng Việt](FCVG101_hoc_va_bao_ve_VI.ipynb). Học mục 1–2 về dữ liệu; 3–5 về vector, model và training; 6–9 về thí nghiệm, đánh giá và inference; 10–12 về OpenCV. Dừng ở các câu tự kiểm tra trước khi đọc tiếp.
 3. Dùng [hướng dẫn thuyết trình](HUONG_DAN_THUYET_TRINH.md) để hai người đổi vai hỏi và trả lời. [Report public](FCVG101_report_public.pdf) là bản tiếng Anh để đối chiếu cách viết kết quả.
 
-Notebook public hiển thị code và giải thích, không có output ảnh. Các bảng kết quả và số tham số nằm trong phần hướng dẫn và các JSON đi kèm. Để chạy, làm theo **Set up → Resources → Run from beginning to end** bên dưới; bạn cần lấy dataset từ chủ sở hữu. Bắt đầu bằng chế độ `review`; `train` chạy lại các thí nghiệm và tốn nhiều thời gian hơn.
+Notebook public đã có output số, biểu đồ kết quả và ảnh mẫu OpenCV để đọc ngay; phần ảnh DeepFashion có trong gói học nội bộ. Nếu nhận `FCVG101_internal_study.zip` từ thành viên nhóm, giải nén rồi mở `START_HERE.html` bằng trình duyệt: bản này có đầy đủ hình và không cần Python để đọc. Để chạy lại code, làm theo **Set up → Resources → Run from beginning to end** bên dưới và tự lấy dataset từ chủ sở hữu. Bắt đầu bằng chế độ `review`; `train` chạy lại các thí nghiệm và tốn nhiều thời gian hơn.
 
 ## Files to use
 
@@ -95,10 +95,12 @@ The recorded crop-input test Recall@1 is 43.68% for frozen CLIP, 56.39% for the 
 
 [Download the current source ZIP](https://github.com/trungledang/FCVG101-Computer-Vision/releases/latest/download/FCVG101_source.zip).
 
-`FCVG101_source.zip` contains the notebooks, requirements, summaries, manifest and instructions. It excludes the dataset, weights, rankings, executed image outputs and local environment. The PDF report and source ZIP are each checked against the brief's 5 MB limit. Keep the separately hosted model resources accessible to the marker.
+`FCVG101_source.zip` contains the notebooks with outputs cleared, requirements, summaries, manifest and instructions. Notebook code and explanations match the GitHub previews. It excludes the dataset, weights, rankings, executed image outputs and local environment. The PDF report and source ZIP are each checked against the brief's 5 MB limit. Keep the separately hosted model resources accessible to the marker.
 
 `verification/` contains local execution evidence, render previews and the small training checks. `_build/` contains local artifact-generation tools. Neither is required to understand or run the main notebook.
 
-For local reading with outputs already visible, open `verification/FCVG101_hoc_va_bao_ve_VI.executed.ipynb`. Its code is identical to the English notebook; the verified English-run outputs are copied into the Vietnamese explanations. `verification_summary.json` records the executed source fingerprint and the checks that passed.
+For full image examples within the study group, use the local `FCVG101_internal_study.zip`: extract it and open `START_HERE.html`. It includes both executed notebooks, the complete report, slides and learning notes, without the dataset or model weights. The HTML embeds its figures, so reading does not require Python or a training run. This bundle stays within the group and is not a public release asset. The original executed Vietnamese notebook also remains at `verification/FCVG101_hoc_va_bao_ve_VI.executed.ipynb`.
+
+Notebook code is identical in English and Vietnamese; the verified English-run outputs are copied into the Vietnamese explanations. `verification_summary.json` records the executed code fingerprint and the checks that passed. The public copy omits loading progress, dependency warnings and the identified DeepFashion image/sample outputs; the saved measurements are unchanged.
 
 The supplied `.gitignore` keeps data, weights, caches and local generated artifacts out of Git. The public repository includes source, small result summaries, learning notes and the public report. Replace group details as needed and follow the module's AI-assistance policy.

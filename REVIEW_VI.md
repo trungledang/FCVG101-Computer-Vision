@@ -33,4 +33,4 @@ Không cần sửa tất cả giới hạn bằng thêm nhiều thí nghiệm ch
 
 ## Còn thao tác nộp bài
 
-Repo public và link model-resource ZIP nằm trong `resource_links.json`. Bản public bỏ output ảnh DeepFashion theo điều khoản dataset; bản local để nộp và học có đủ hình. Kiểm lại thông tin thành viên và quy định công bố AI của lớp trước khi nộp CMS.
+Repo public và link model-resource ZIP nằm trong `resource_links.json`. Notebook public có sẵn output số, biểu đồ và hình mẫu OpenCV; lược ảnh và annotation ví dụ DeepFashion theo điều khoản dataset. Gói local `FCVG101_internal_study.zip` có đầy đủ hình và HTML mở bằng trình duyệt cho nhóm học nội bộ, không kèm dataset. Kiểm lại thông tin thành viên và quy định công bố AI của lớp trước khi nộp CMS.

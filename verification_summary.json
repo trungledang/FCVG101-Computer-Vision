@@ -53,7 +53,7 @@
   },
   "parameter_counts": {
     "check": "Shape/parameter audit only; no weights loaded, GPU allocation, forward pass or training.",
-    "notebook_sha256": "ab7da3a45c05074a87e516709ab329b6db76ea76b4ebdf569c00d3c2cc0c2ba4",
+    "notebook_sha256": "5ecbccb5f672e3aa8d02a479825fc04eba91c6a69df53a91c9e0bed8de9b5ef6",
     "config_sha256": "b575ef3c36f2a057fa19e221650105052d61cc9c1a972ec15019c6261ec98770",
     "full_clip_parameters_including_text": 151277313,
     "image_encoder_with_projection_parameters": 87849216,
@@ -96,6 +96,25 @@
     "mode": "review",
     "bootstrap_enabled": false,
     "parameter_counts_crosschecked": true,
-    "full_benchmark_training_rerun": false
+    "full_benchmark_training_rerun": false,
+    "cached_public_outputs": true
+  },
+  "public_output_provenance": {
+    "code_matches_verified_execution": true,
+    "deepfashion_image_sample_cells_omitted": [
+      3,
+      5,
+      18,
+      20,
+      24
+    ],
+    "retained_figure_cells": [
+      16,
+      22,
+      26
+    ],
+    "loading_progress_and_dependency_warnings_omitted": true,
+    "submission_zip_outputs_cleared": true,
+    "internal_study_bundle_publicly_uploaded": false
   }
 }
