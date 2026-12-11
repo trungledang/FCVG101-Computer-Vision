@@ -1,8 +1,17 @@
 # Tập trình bày để hiểu, không học thuộc bài
 
-Slide bằng tiếng Anh, speaker notes trong PowerPoint bằng tiếng Việt. Bản hoàn thiện có **12 slide, tính cả bìa và kết luận**, phù hợp khoảng 12–15 phút. Không có slide hỏi–đáp hay phần backup. Khi tập nói, mở Notes trong PowerPoint; khi trình chiếu, dùng Presenter View để xem ghi chú trên màn hình riêng.
+Slide bằng tiếng Anh, speaker notes trong PowerPoint bằng tiếng Việt. Bản hoàn thiện có **14 slide, tính cả bìa và kết luận**, phù hợp khoảng 14–16 phút. Không có slide hỏi–đáp hay phần backup. Khi tập nói, mở Notes trong PowerPoint; khi trình chiếu, dùng Presenter View để xem ghi chú trên màn hình riêng.
 
-Mạch trình bày: (1) giới thiệu; (2) bài toán, nhãn và dữ liệu; (3) ba phương pháp; (4) training và số tham số; (5) thiết kế thực nghiệm và Recall; (6) xử lý ảnh; (7) kết quả chính; (8) ví dụ đúng/sai; (9) calibration; (10) filtering và đặc trưng; (11) optical flow; (12) kết luận và giới hạn. Các câu tự kiểm tra bên dưới chỉ dùng lúc học, không nằm trong slide trình bày.
+Mạch trình bày sau trang bìa:
+
+- Trang 2–3: ảnh đầu vào, nhãn `item_id`, ground truth và cách chia dữ liệu.
+- Trang 4–5: ba phương pháp, training và tham số nào được cập nhật.
+- Trang 6–7: các phép so sánh, Recall, chọn learning rate và checkpoint bằng validation.
+- Trang 8–10: xử lý ảnh, kết quả và các trường hợp dự đoán sai.
+- Trang 11–13: calibration, filtering/đặc trưng và optical flow.
+- Trang 14: kết luận cùng giới hạn của thí nghiệm.
+
+Ưu tiên hiểu trang 2–7 trước khi học các con số kết quả. Tên tác giả ở chân trang 4–5 có link tới paper gốc; ghi chú và report có nguồn đầy đủ. Sơ đồ được vẽ cho code của nhóm, không phải ảnh chụp nguyên pipeline từ paper. Các câu tự kiểm tra bên dưới chỉ dùng lúc học, không nằm trong slide trình bày.
 
 ## Câu chuyện trong 40 giây
 
