@@ -25,9 +25,9 @@ Python 3.12 is the tested version. Create a virtual environment, select it as th
 
 ```powershell
 python -m venv .venv
-.venv\Scripts\python.exe -m pip install -r requirements.txt
-.venv\Scripts\python.exe -m pip install jupyterlab
-.venv\Scripts\python.exe -m ipykernel install --user --name fcvg101
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m pip install jupyterlab
+.\.venv\Scripts\python.exe -m ipykernel install --user --name fcvg101
 ```
 
 For CUDA, install the PyTorch build appropriate to the machine using the official selector at https://pytorch.org/get-started/locally/ . CPU inference also works but is slower. The recorded experiment used an RTX 3050 Ti Laptop GPU with 4 GB VRAM. `environment.json` records the environment used to verify this package.
@@ -69,6 +69,8 @@ To run training instead, change the first cell to `MODE = "train"` or set `FCVG_
 
 The rewritten training loop advances its cosine schedule only after a successful mixed-precision optimiser update. The historical v1 code advanced it even if gradient scaling skipped an update. The new path is therefore a documented reproduction of the experimental recipe with that correction, not a promise of bitwise identical results.
 
+The rewritten training code has also completed two full-data, eight-epoch seed-0 checks with crop inputs. Test R@1 is **57.08% for the adapter and 88.81% for LoRA**, compared with 57.12% and 88.75% for historical seed 0. These checks use the previously selected rates; they do not replace the historical three-seed table. See `reproduction_seed0/README.md` for the protocol, histories and separate resource download.
+
 ## Read the results correctly
 
 The input is an RGB image and, for crop mode, a supplied box. The output is an image ranking. Labels are product identities, not clothing categories. Test products are excluded from training. ArcFace uses 3,598 training identities; its training-only prototypes are discarded for retrieval.
@@ -80,5 +82,7 @@ The recorded crop-input test Recall@1 is 43.68% for frozen CLIP, 56.39% for the 
 `FCVG101_source.zip` contains the notebooks, requirements, summaries, manifest and instructions. It excludes the dataset, weights, rankings, executed image outputs and local environment. The PDF report and source ZIP are each checked against the brief's 5 MB limit. Keep the separately hosted model resources accessible to the marker.
 
 `verification/` contains local execution evidence, render previews and the small training checks. `_build/` contains local artifact-generation tools. Neither is required to understand or run the main notebook.
+
+For local reading with outputs already visible, open `verification/FCVG101_hoc_va_bao_ve_VI.executed.ipynb`. Its code is identical to the English notebook; the verified English-run outputs are copied into the Vietnamese explanations. `verification_summary.json` records the executed source fingerprint and the checks that passed.
 
 The supplied `.gitignore` keeps data, weights, caches and local generated artifacts out of Git. The public repository includes source, small result summaries, learning notes and the public report. Replace group details as needed and follow the module's AI-assistance policy.

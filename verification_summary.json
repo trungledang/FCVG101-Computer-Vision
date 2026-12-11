@@ -1,0 +1,50 @@
+{
+  "code_cells": 14,
+  "code_sha256": "c1b82ca82eec908cba1950ef8a2344886eee50886b898d0ef3bce6f51fe823b7",
+  "english_executed_without_errors": true,
+  "both_languages_identical_code": true,
+  "historical_metric_sets_recomputed": 10,
+  "fresh_metric_sets_recomputed": 2,
+  "fresh_inference_queries": 16,
+  "fresh_top1_agreement": 16,
+  "fresh_training_smoke": {
+    "purpose": "One-epoch integration checks on 128 images. Not benchmark scores.",
+    "methods": {
+      "adapter": {
+        "epochs": 1,
+        "train_images": 128,
+        "adaptation_keys": 2,
+        "max_weight_change": 0.004502058029174805,
+        "finite_loss": true,
+        "original_weights_frozen": true
+      },
+      "lora": {
+        "epochs": 1,
+        "train_images": 128,
+        "adaptation_keys": 48,
+        "max_weight_change": 0.00045020366087555885,
+        "finite_loss": true,
+        "original_weights_frozen": true
+      }
+    }
+  },
+  "fresh_full_data_seed0": {
+    "adapter": {
+      "R@1": 57.08,
+      "R@10": 85.63,
+      "R@20": 90.27
+    },
+    "lora": {
+      "R@1": 88.81,
+      "R@10": 97.5,
+      "R@20": 98.4
+    }
+  },
+  "public_resource_download": {
+    "url": "https://github.com/trungledang/FCVG101-Computer-Vision/releases/download/coursework-v1/FCVG101_model_resources.zip",
+    "anonymous_download": true,
+    "bytes": 16385153,
+    "sha256": "96ce01101c9b7671aa274392dc70f2b95439016e09a4be77f5cce55b0aea4fac",
+    "verified_artifacts": 40
+  }
+}

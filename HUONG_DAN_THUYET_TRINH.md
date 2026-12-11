@@ -61,6 +61,8 @@ Mỗi lượt chỉ học một phần khoảng 10–15 phút. Cuối lượt gh
 
 **21. Nhóm tự làm gì và dùng lại gì?** Dùng backbone pretrained, các phương pháp và thư viện đã dẫn nguồn. Phần bài tập là tổ chức dữ liệu/split, cấu hình preprocessing, áp dụng thích nghi cho retrieval, thiết kế so sánh, đánh giá lỗi và giải thích đầu ra. Tài liệu/code có hỗ trợ AI; hai bạn cần tự kiểm và hiểu trước khi nhận trình bày. Mục 13.
 
+**22. “Sản phẩm chưa thấy” có nghĩa chưa từng xuất hiện trong pretraining không?** Nhóm chỉ kiểm tra sản phẩm không nằm trong tập adaptation train của bài này. Nhóm không kiểm chứng được toàn bộ dữ liệu pretraining của CLIP, nên không khẳng định nó chưa từng gặp ảnh tương tự trên web. Tách hai phạm vi này khi trả lời.
+
 ## Khi bị hỏi ngoài phạm vi
 
 Trả lời theo bốn bước: kết luận ngắn; chỉ bảng/code/ảnh hỗ trợ; nói giới hạn; nêu phép thử cần thêm. Ví dụ: “Trong setting này C cao hơn B khoảng 32,46 điểm phần trăm. Bảng ba seed hỗ trợ điều đó. Nhóm chưa tách capacity khỏi vị trí. Muốn tách sẽ làm đối chứng cùng budget tham số và tuning.”

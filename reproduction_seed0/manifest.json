@@ -1,0 +1,30 @@
+{
+  "adapter_crop_seed0_rewritten.json": {
+    "bytes": 1668,
+    "sha256": "5a25b775af7eeb3a916b7e19e384627ce0523dd8d7e4e964878cc67bb31aaf38"
+  },
+  "adapter_crop_seed0_rewritten.pt": {
+    "bytes": 526117,
+    "sha256": "4a53e020479d4e98e0b8c17a58573cf2144d9048136561d2fc8f650676f3426c"
+  },
+  "adapter_crop_seed0_rewritten_top.npy": {
+    "bytes": 1137568,
+    "sha256": "374a6a0a61587c943f80a7e0bf338d173f9a1dfa00f8cbd427219c5159f7fa13"
+  },
+  "lora_crop_seed0_rewritten.json": {
+    "bytes": 1664,
+    "sha256": "51637a7afa22f5de8a738f089e341810003361cc1d2f9859a22627343cb9b822"
+  },
+  "lora_crop_seed0_rewritten.pt": {
+    "bytes": 1197267,
+    "sha256": "986fbe4318744f344c4ff9d6c3988718c3435f8eaafd87f645559c3e1f70251f"
+  },
+  "lora_crop_seed0_rewritten_top.npy": {
+    "bytes": 1137568,
+    "sha256": "cfbef476fd87eecb342f5ccae48ad98e958b867b682e795b4c71a22e53e7a207"
+  },
+  "protocol.json": {
+    "bytes": 600,
+    "sha256": "c1dd2139f06516c183a660e02ac2fc46ad26a7e7eea57dfe1b3811e19a33339c"
+  }
+}

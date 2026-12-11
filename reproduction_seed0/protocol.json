@@ -1,0 +1,24 @@
+{
+  "purpose": "Fresh seed-0 execution of rewritten code on full data; historical three-seed results remain separate.",
+  "settings_fixed_before_test": [
+    [
+      "adapter",
+      "crop",
+      0,
+      0.003,
+      8
+    ],
+    [
+      "lora",
+      "crop",
+      0,
+      0.0003,
+      8
+    ]
+  ],
+  "training_images": 23370,
+  "validation_query": 1189,
+  "validation_gallery": 1323,
+  "base_revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+  "changes_from_v1": "Scheduler skips overflowed fp16 updates; explicit data-loader seed. No bitwise equivalence claimed."
+}

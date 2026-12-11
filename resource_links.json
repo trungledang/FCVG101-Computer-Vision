@@ -1,7 +1,7 @@
 {
   "repository_url": "https://github.com/trungledang/FCVG101-Computer-Vision",
   "trained_model_resource_url": "https://github.com/trungledang/FCVG101-Computer-Vision/releases/download/coursework-v1/FCVG101_model_resources.zip",
-  "status": "Publication in progress. The final verification record confirms release availability.",
+  "status": "Published. Anonymous download verified against all 40 recorded artifact fingerprints.",
   "local_bundle": "FCVG101_model_resources.zip",
   "dataset": "https://mmlab.ie.cuhk.edu.hk/projects/DeepFashion/InShopRetrieval.html",
   "backbone": "https://huggingface.co/openai/clip-vit-base-patch32/tree/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
