@@ -1,0 +1,17 @@
+{
+  "name": "zeroshot_full",
+  "method": "zeroshot",
+  "mode": "full",
+  "seed": 0,
+  "history": [],
+  "val": {
+    "R@1": 73.09,
+    "R@10": 92.35,
+    "R@20": 95.04
+  },
+  "test": {
+    "R@1": 45.52,
+    "R@10": 74.34,
+    "R@20": 80.67
+  }
+}

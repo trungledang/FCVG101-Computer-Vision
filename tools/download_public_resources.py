@@ -30,12 +30,12 @@ for url, target in jobs:
         shutil.copyfileobj(response,handle)
     temporary.replace(target)
 manifest=json.loads((ROOT/"results_manifest.json").read_text())
-if not all((ROOT/"results_v1"/name).exists() for name in manifest["files"]):
+if not all((ROOT/"results"/name).exists() for name in manifest["files"]):
     url=json.loads((ROOT/"resource_links.json").read_text())["trained_model_resource_url"]
     if not url:
         raise RuntimeError("Add the trained-model resource URL or extract the supplied local ZIP.")
     bundle=ROOT/"FCVG101_model_resources.zip"
-    print("Downloading recorded adaptations and rankings",flush=True)
+    print("Downloading trained adapters and rankings",flush=True)
     with urllib.request.urlopen(url,timeout=120) as response, bundle.open("wb") as handle:
         shutil.copyfileobj(response,handle)
     with zipfile.ZipFile(bundle) as archive:

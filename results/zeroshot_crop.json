@@ -1,0 +1,17 @@
+{
+  "name": "zeroshot_crop",
+  "method": "zeroshot",
+  "mode": "crop",
+  "seed": 0,
+  "history": [],
+  "val": {
+    "R@1": 72.16,
+    "R@10": 92.01,
+    "R@20": 94.37
+  },
+  "test": {
+    "R@1": 43.68,
+    "R@10": 73.27,
+    "R@20": 79.8
+  }
+}
