@@ -14,7 +14,7 @@ Given one photograph of a garment, find other photographs of the **same product*
 
 Adapter rows are means over three training runs. Cropping to the garment lowers CLIP alone by 1.8 points and raises the trained adapter by 2.7 points, so image preparation and model need to be chosen together. The three augmentation runs disagree strongly (52.9, 53.1, 59.1 Recall@1), so we draw no conclusion about augmentation.
 
-**Bắt đầu học bằng tiếng Việt:** đọc [notebook tiếng Việt](FCVG101_hoc_va_bao_ve_VI.ipynb) (có sẵn kết quả, không cần chạy), xem [slide](FCVG101_slides_public.pdf), rồi tập nói theo [hướng dẫn thuyết trình](HUONG_DAN_THUYET_TRINH.md).
+**Bắt đầu học bằng tiếng Việt:** đọc [notebook tiếng Việt](FCVG101_hoc_va_bao_ve_VI.ipynb) (có sẵn kết quả, không cần chạy), xem [slide](FCVG101_slides.pptx), rồi tập nói theo [hướng dẫn thuyết trình](HUONG_DAN_THUYET_TRINH.md).
 
 ## Files
 
@@ -22,14 +22,12 @@ Adapter rows are means over three training runs. Cropping to the garment lowers 
 |---|---|
 | [FCVG101_end_to_end.ipynb](FCVG101_end_to_end.ipynb) | Main notebook: data, model, training, evaluation, inference, Task 3 |
 | [FCVG101_hoc_va_bao_ve_VI.ipynb](FCVG101_hoc_va_bao_ve_VI.ipynb) | The same code with Vietnamese explanations and self-check questions |
-| [FCVG101_report_public.pdf](FCVG101_report_public.pdf) | Report |
-| [FCVG101_slides_public.pptx](FCVG101_slides_public.pptx), [PDF](FCVG101_slides_public.pdf) | 16 slides in English with Vietnamese speaker notes |
+| [FCVG101_report.pdf](FCVG101_report.pdf) | Report |
+| [FCVG101_slides.pptx](FCVG101_slides.pptx) | 16 slides in English with Vietnamese speaker notes |
 | [HUONG_DAN_THUYET_TRINH.md](HUONG_DAN_THUYET_TRINH.md) | Rehearsal plan and likely questions (Vietnamese) |
 | [METHODS_AND_SCOPE_VI.md](METHODS_AND_SCOPE_VI.md) | Why we chose this method, and its limits (Vietnamese) |
 | [KET_QUA_THAM_KHAO.md](KET_QUA_THAM_KHAO.md) | Published results on the same dataset, with sources (Vietnamese) |
 | `results/` | Scores, training history and settings of every run |
-
-The dataset terms do not allow public redistribution of its photographs. Public files therefore show drawings instead; all numbers are identical to the coursework version.
 
 ## Run
 

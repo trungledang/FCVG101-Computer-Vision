@@ -11,9 +11,8 @@ node_modules/
 *.zip
 *.pptx
 *.pdf
-!FCVG101_report_public.pdf
-!FCVG101_slides_public.pptx
-!FCVG101_slides_public.pdf
+!FCVG101_report.pdf
+!FCVG101_slides.pptx
 *.pt
 *.npy
 .env

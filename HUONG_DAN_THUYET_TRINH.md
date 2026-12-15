@@ -2,7 +2,7 @@
 
 16 slide tiếng Anh, lời nói tiếng Việt nằm trong phần Notes của PowerPoint. Thời lượng khoảng 13–16 phút. Khi trình chiếu, mở **Presenter View** để chỉ mình thấy Notes.
 
-Dùng `FCVG101_slides.pptx` khi trình bày (có ảnh thật). Bản `_public` trên GitHub dùng hình vẽ thay ảnh, số liệu giống hệt.
+Dùng `FCVG101_slides.pptx` khi trình bày (có ảnh thật).
 
 ## Câu chuyện trong 30 giây
 
