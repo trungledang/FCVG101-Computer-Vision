@@ -23,7 +23,7 @@ Adapter rows are means over three training runs. Cropping to the garment lowers 
 | [FCVG101_end_to_end.ipynb](FCVG101_end_to_end.ipynb) | Main notebook: data, model, training, evaluation, inference, Task 3 |
 | [FCVG101_hoc_va_bao_ve_VI.ipynb](FCVG101_hoc_va_bao_ve_VI.ipynb) | The same code with Vietnamese explanations and self-check questions |
 | [FCVG101_report.pdf](FCVG101_report.pdf) | Report |
-| [FCVG101_slides.pptx](FCVG101_slides.pptx) | 16 slides in English with Vietnamese speaker notes |
+| [FCVG101_slides.pptx](FCVG101_slides.pptx) | 16 slides in Vietnamese with speaker notes |
 | [HUONG_DAN_THUYET_TRINH.md](HUONG_DAN_THUYET_TRINH.md) | Rehearsal plan and likely questions (Vietnamese) |
 | [METHODS_AND_SCOPE_VI.md](METHODS_AND_SCOPE_VI.md) | Why we chose this method, and its limits (Vietnamese) |
 | [KET_QUA_THAM_KHAO.md](KET_QUA_THAM_KHAO.md) | Published results on the same dataset, with sources (Vietnamese) |

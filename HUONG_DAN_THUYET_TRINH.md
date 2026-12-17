@@ -1,6 +1,6 @@
 # Tập thuyết trình
 
-16 slide tiếng Anh, lời nói tiếng Việt nằm trong phần Notes của PowerPoint. Thời lượng khoảng 13–16 phút. Khi trình chiếu, mở **Presenter View** để chỉ mình thấy Notes.
+16 slide tiếng Việt, lời nói nằm trong phần Notes của PowerPoint. Thời lượng khoảng 13–16 phút. Khi trình chiếu, mở **Presenter View** để chỉ mình thấy Notes.
 
 Dùng `FCVG101_slides.pptx` khi trình bày (có ảnh thật).
 
