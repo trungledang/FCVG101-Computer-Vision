@@ -1,4 +1,3 @@
-"""Download public inputs; acquire DeepFashion and trained weights separately."""
 from pathlib import Path
 import urllib.request
 import json
