@@ -12,9 +12,9 @@ This is an educational Computer Vision project. It uses existing methods and lib
 
 Each third-party component retains its own licence. No licence for those components is replaced by this repository.
 
-DeepFashion's agreement permits non-commercial research use and allows internal copies at a single site within the same organization, while restricting public redistribution. See the [original agreement](https://mmlab.ie.cuhk.edu.hk/projects/DeepFashion/DeepFashionAgreement.pdf). The public repository does not redistribute its images or raw annotations. Obtain the data directly from the owner.
+DeepFashion's agreement permits non-commercial research use and allows internal copies at a single site within the same organization, while restricting public redistribution. See the [original agreement](https://mmlab.ie.cuhk.edu.hk/projects/DeepFashion/DeepFashionAgreement.pdf). This repository does not contain the dataset. Obtain the data directly from the owner.
 
-The public notebooks keep saved numeric outputs, the results chart and OpenCV sample figures. DeepFashion image panels and the example raw annotation are omitted. The report and slides show a few example photographs for the course presentation. The local internal-study bundle contains complete executed notebooks and an HTML reading copy for the group, not a public release asset. It includes no dataset archive. Use the complete image examples within the permitted internal study setting.
+The notebooks, report and slides show a few example photographs from DeepFashion for the course presentation.
 
 The release contains trained adapter weights, experimental summaries and predicted gallery indices. It does not contain DeepFashion pixels, raw annotation tables or the pretrained CLIP checkpoint. These resources accompany an educational/non-commercial experiment; consult the underlying data and model terms for reuse.
 
